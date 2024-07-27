@@ -13,7 +13,7 @@ Palmon is a mod for Cobblemon that introduces gameplay inspired by Palworld. Thi
 | [Watering](https://github.com/Zanckor/PalmonWiki/wiki/Watering-💧) 💧    | Watering crops or plants                  |
 | [Lumbering](https://github.com/Zanckor/PalmonWiki/wiki/Lumbering-🌲) 🌲  | Chopping down trees and gathering wood    |
 | [Transporting](https://github.com/Zanckor/PalmonWiki/wiki/Transporting-📦) 📦 | Transporting items                   |
-| [Chef](#chef) 🍳            | Cooking food                             |
+| [Chef](https://github.com/Zanckor/PalmonWiki/wiki/Chef-🍳) 🍳            | Cooking food                             |
 | [Kindling](#kindling) 🔥    | Gathering and preparing kindling          |
 | [Medicine](#medicine) 💊    | Collecting and preparing medicinal herbs  |
 | [Guard](#guard) 🛡️         | Protecting areas from hostile mobs        |
