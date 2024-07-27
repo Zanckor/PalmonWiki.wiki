@@ -8,7 +8,7 @@ Palmon is a mod for Cobblemon that introduces gameplay inspired by Palworld. Thi
 ### Tasks 📋
 | Task                       | Description                               |
 |----------------------------|-------------------------------------------|
-| [Farming](#farming) 🌱     | Planting and harvesting crops             |
+| [Farming](https://github.com/Zanckor/PalmonWiki/wiki/Farming) 🌱     | Planting and harvesting crops             |
 | [Mining](#mining) ⛏️       | Mining resources                          |
 | [Watering](#watering) 💧    | Watering crops or plants                  |
 | [Lumbering](#lumbering) 🌲  | Chopping down trees and gathering wood    |
