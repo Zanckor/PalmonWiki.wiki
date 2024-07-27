@@ -23,7 +23,7 @@ Palmon is a mod for Cobblemon that introduces gameplay inspired by Palworld. Thi
 ### Other Sections
 | Section                    | Description                          |
 |----------------------------|--------------------------------------|
-| [Commands](#commands) 📝    | Commands available in the mod        |
+| [Commands](https://github.com/Zanckor/PalmonWiki/wiki/Commands) 📝    | Commands available in the mod        |
 | [Working Area](#working-area) 📍 | Area work system and limitations |
 | [Configuration](#configuration) ⚙️ | Configuration and mod integration |
 
