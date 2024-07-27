@@ -30,6 +30,4 @@ Palmon is a mod for Cobblemon that introduces gameplay inspired by Palworld. Thi
 ### FAQ ❓
 | Question                                                 | Answer                                                                 |
 |----------------------------------------------------------|------------------------------------------------------------------------|
-| [How do tasks work?](#How-Do-Tasks-Work)                 | Explanation of how tasks are assigned and performed by Pokémon.         |
-| [How to speed up tasks?](#how-to-speed-up-tasks)         | Tips and methods to accelerate the completion of tasks by Pokémon.      |
-| [How to activate a task for a Pokémon?](#how-to-activate-a-task-for-a-pokémon) | Steps to assign and activate specific tasks for a Pokémon. |
+| [How do tasks work?](https://github.com/Zanckor/PalmonWiki/wiki/How-Do-Tasks-Work)                 | Explanation of how tasks are assigned and performed by Pokémon.         |
