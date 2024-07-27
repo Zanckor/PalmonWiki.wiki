@@ -1,5 +1,3 @@
-# Farming
-
 The Farming task is a non-premium task available by default to Grass, Bug, Fairy, and Normal-type Pokémon. This task requires the item Mulch to activate.
 
 ### How Farming Works
