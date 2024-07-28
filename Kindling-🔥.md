@@ -25,3 +25,6 @@ The Kindling task is a premium task available by default to Fire and Dragon-type
 - **Behavior**: Searches for furnaces without fuel, supplies fuel freely, and continues the process until fuel is exhausted. The duration of the fuel is configurable and depends on the Pokémon’s level.
 
 For more detailed information on other tasks and their mechanisms, refer to the [Tasks](https://github.com/Zanckor/PalmonWiki/wiki) section.
+
+https://github.com/user-attachments/assets/e72ec252-c500-407f-be5f-8a9badc7de78
+
