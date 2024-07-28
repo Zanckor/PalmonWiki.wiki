@@ -9,7 +9,7 @@ The Mining task is a non-premium task available by default to Rock, Steel, and G
 
 ### Task Mechanism
 
-- To start working, the Pokémon must have a block or its drop (e.g., coal ore or coal) in its hand.
+- To start working, the Pokémon must have a block or its drop (e.g., coal ore or coal) in its held slot (Not inventory).
 - The Pokémon will look for a block of the same type or a block that drops the same item within an 8-block radius (the same as a player's reach).
 - If the Pokémon can access the block (i.e., there are no blocks obstructing the path), it will start breaking it.
 - The Pokémon cannot break unbreakable blocks.
