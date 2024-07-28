@@ -27,3 +27,6 @@ The Mining task is a non-premium task available by default to Rock, Steel, and G
 - **Behavior**: Looks for and breaks blocks of the same type, collects the item, and moves to the next block.
 
 For more detailed information on other tasks and their mechanisms, refer to the [Tasks](https://github.com/Zanckor/PalmonWiki/wiki) section.
+
+https://github.com/user-attachments/assets/95e3b7a4-2975-4932-9e60-ae8b761fc117
+
