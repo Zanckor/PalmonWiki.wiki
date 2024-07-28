@@ -24,3 +24,6 @@ The Watering task is a premium task available by default to Water and Ice-type P
 - **Behavior**: Searches for and waters plants on farmland, growing them one level at a time, with visual water particles indicating the task.
 
 For more detailed information on other tasks and their mechanisms, refer to the [Tasks](https://github.com/Zanckor/PalmonWiki/wiki) section.
+
+https://github.com/user-attachments/assets/e4565ebd-5e46-4db8-b565-07e96d8cb88a
+
