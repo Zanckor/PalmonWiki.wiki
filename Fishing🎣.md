@@ -27,3 +27,6 @@ The Fishing task is a premium task available by default to Water, Ice, and Drago
 - **Behavior**: Moves within a defined area, attempts to fish at intervals depending on its level, and collects items based on a configurable Loot Table. Items are dropped into the water if the Pokémon’s inventory is full.
 
 For more detailed information on other tasks and their mechanisms, refer to the [Tasks](https://github.com/Zanckor/PalmonWiki/wiki) section.
+
+https://github.com/user-attachments/assets/aedce7f7-16a4-45d2-bffe-fb6d52d36834
+
