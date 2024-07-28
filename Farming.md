@@ -23,3 +23,5 @@ The Farming task is a non-premium task available by default to Grass, Bug, Fairy
 - **Behavior**: Harvests fully grown plants, collects items, and replants if the seed is available.
 
 For more detailed information on other tasks and their mechanisms, refer to the [Tasks](https://github.com/Zanckor/PalmonWiki/wiki) section.
+
+https://github.com/user-attachments/assets/994fa071-3f79-4f6a-8a29-d87b5d5e26d5
