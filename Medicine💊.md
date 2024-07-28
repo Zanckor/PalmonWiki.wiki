@@ -30,3 +30,6 @@ The Medicine task is a premium task available by default to Fairy-type Pokémon.
 - **Behavior**: Heals nearby targets (player, their Pokémon, or pets) by regenerating health and removing negative potion effects. Healing speed and effectiveness depend on the Pokémon’s level. Cannot heal itself or Pokémon in combat.
 
 For more detailed information on other tasks and their mechanisms, refer to the [Tasks](https://github.com/Zanckor/PalmonWiki/wiki) section.
+
+https://github.com/user-attachments/assets/e4cf050e-7261-4e7f-824a-77977bbf0521
+
