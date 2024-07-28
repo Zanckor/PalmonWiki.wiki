@@ -24,3 +24,6 @@ The Lumbering task is a non-premium task available by default to Grass, Bug, Fig
 - **Behavior**: Searches for and cuts trees from the bottom up, affecting only wooden logs and not crafted blocks. Collected blocks are stored in the inventory.
 
 For more detailed information on other tasks and their mechanisms, refer to the [Tasks](https://github.com/Zanckor/PalmonWiki/wiki) section.
+
+https://github.com/user-attachments/assets/9274e750-c38a-4c31-a85b-5ac24035fb7b
+
