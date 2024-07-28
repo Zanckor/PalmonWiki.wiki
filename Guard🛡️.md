@@ -31,3 +31,6 @@ The Guard task is a non-premium task available by default to Steel, Rock, and Fi
 - **Behavior**: Patrolling a specified area, attacking hostile entities using one of its moves, and collecting items dropped by defeated enemies. Damage dealt depends on the Pokémon’s level and move used, with adjustments for the target’s defense.
 
 For more detailed information on other tasks and their mechanisms, refer to the [Tasks](https://github.com/Zanckor/PalmonWiki/wiki) section.
+
+https://github.com/user-attachments/assets/e20cc2c3-6b79-4cd2-a8e1-d4ed0b4e3847
+
