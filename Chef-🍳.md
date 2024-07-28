@@ -25,3 +25,6 @@ The Chef task is a premium task available by default to Fire, Dragon, and Fairy-
 - **Behavior**: Gathers items to cook and fuel from nearby containers, uses the nearest furnace, waits for items to cook, retrieves the results, refills supplies, and repeats the process.
 
 For more detailed information on other tasks and their mechanisms, refer to the [Tasks](https://github.com/Zanckor/PalmonWiki/wiki) section.
+
+https://github.com/user-attachments/assets/f74658f6-94ca-421c-a19d-56ea2a02454b
+
