@@ -5,6 +5,12 @@ Palmon is a mod for Cobblemon that introduces gameplay inspired by Palworld. Thi
 
 ## Table of Contents
 
+### FAQ ❓
+| Question                                                 | Answer                                                                 |
+|----------------------------------------------------------|------------------------------------------------------------------------|
+| [How do tasks work?](https://github.com/Zanckor/PalmonWiki/wiki/How-Do-Tasks-Work)                 | Explanation of how tasks are assigned and performed by Pokémon.         |
+| [How to give items to Pokémon?](https://github.com/Zanckor/PalmonWiki/wiki/Give-Pokémon-Items) | Explanation of how can you give to held items to your Pokémon. |
+
 ### Tasks 📋
 | Task                       | Description                               |
 |----------------------------|-------------------------------------------|
@@ -25,9 +31,3 @@ Palmon is a mod for Cobblemon that introduces gameplay inspired by Palworld. Thi
 |----------------------------|--------------------------------------|
 | [Commands](https://github.com/Zanckor/PalmonWiki/wiki/Commands) 📝    | Commands available in the mod        |
 | [Working Area](https://github.com/Zanckor/PalmonWiki/wiki/Working-Area) 📍 | Area work system and limitations |
-
-### FAQ ❓
-| Question                                                 | Answer                                                                 |
-|----------------------------------------------------------|------------------------------------------------------------------------|
-| [How do tasks work?](https://github.com/Zanckor/PalmonWiki/wiki/How-Do-Tasks-Work)                 | Explanation of how tasks are assigned and performed by Pokémon.         |
-| [How to give items to Pokémon?](https://github.com/Zanckor/PalmonWiki/wiki/Give-Pokémon-Items) | Explanation of how can you give to held items to your Pokémon. |
