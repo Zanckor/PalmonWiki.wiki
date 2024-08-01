@@ -1,6 +1,7 @@
 # How to install this mod into your server
 
-This mod is divided into two versions. Lite version and Premium version, each version is a different .jar
+This mod is divided into two versions. Lite version and Premium version, each version is a different .jar.
+You only need this mod installed in your server. Do not give it to your users.
 
 
 ### Lite Version
