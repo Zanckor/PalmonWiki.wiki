@@ -21,10 +21,10 @@ Palmon is a mod for Cobblemon that introduces gameplay inspired by Palworld. Thi
 | [Lumbering](https://github.com/Zanckor/PalmonWiki/wiki/Lumbering-🌲) 🌲  | Chopping down trees and gathering wood    |
 | [Transporting](https://github.com/Zanckor/PalmonWiki/wiki/Transporting-📦) 📦 | Transporting items                   |
 | [Chef](https://github.com/Zanckor/PalmonWiki/wiki/Chef-🍳) 🍳            | Cooking food                             |
-| [Kindling](https://github.com/Zanckor/PalmonWiki/wiki/Kindling-🔥) 🔥    | Gathering and preparing kindling          |
-| [Medicine](https://github.com/Zanckor/PalmonWiki/wiki/Medicine💊) 💊    | Collecting and preparing medicinal herbs  |
+| [Kindling](https://github.com/Zanckor/PalmonWiki/wiki/Kindling-🔥) 🔥    | Kindling furnaces          |
+| [Medicine](https://github.com/Zanckor/PalmonWiki/wiki/Medicine💊) 💊    | Healing you and your pets or pokes  |
 | [Guard](https://github.com/Zanckor/PalmonWiki/wiki/Guard🛡%EF%B8%8F) 🛡️         | Protecting areas from hostile mobs        |
-| [Poisoning](https://github.com/Zanckor/PalmonWiki/wiki/Poisoning☠%EF%B8%8F) ☠️  | Handling or creating poisonous substances |
+| [Poisoning](https://github.com/Zanckor/PalmonWiki/wiki/Poisoning☠%EF%B8%8F) ☠️  | Protecting area from hositle mobs and applying poison |
 | [Fishing](https://github.com/Zanckor/PalmonWiki/wiki/Fishing🎣) 🎣      | Catching fish and other aquatic resources |
 
 ### Other Sections
