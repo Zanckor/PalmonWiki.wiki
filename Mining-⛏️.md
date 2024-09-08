@@ -19,7 +19,7 @@ The Mining task is a non-premium task available by default to Rock, Steel, and G
 - After breaking the block, the Pokémon will move to the next block.
 
 ### Pick Up Items
-- If the Pokemon is working it will pick up nearby items. Otherwise, if it is not working (even if has holding a correct item, but no there is no nearby block to break) it will not pick up any item from ground.
+- If the Pokemon is working it will pick up nearby items. Otherwise, if it is not working (even if has holding a correct item, but there is no nearby block to break) it will not pick up any item from ground.
 
 ### Summary
 
